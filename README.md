@@ -42,9 +42,3 @@ I build websites, small macOS/desktop tools and agent skills — mostly with Typ
 
 🌐 [martingeltl.com](https://martingeltl.com)
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MartinGeltl21&show_icons=true&hide_border=true&theme=github_dark" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MartinGeltl21&layout=compact&hide_border=true&theme=github_dark" height="150" alt="Top languages" />
-</p>
