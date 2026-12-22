@@ -40,5 +40,5 @@ I build websites, small macOS/desktop tools and agent skills — mostly with Typ
 
 ## Elsewhere
 
-🌐 [martingeltl.com](https://martingeltl.com)
+🌐 [Layer2 Media](https://layer2media.de) · [geltl.dev](https://geltl.dev)
 
