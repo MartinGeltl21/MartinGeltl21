@@ -1,6 +1,6 @@
 # Hi, I'm Martin 👋
 
-📍 Jena | 🛠️ Fachinformatiker-Azubi & Builder | ₿ Bitcoin-Nerd
+🛠️ Fachinformatiker-Azubi & Builder | ₿ Bitcoin-Nerd
 
 I build websites, small macOS/desktop tools and agent skills — mostly with TypeScript, Next.js and Claude.
 
