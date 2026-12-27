@@ -27,6 +27,7 @@ I build websites, small macOS/desktop tools and agent skills — mostly with Typ
 - 🐦 [**Doctrine Daily**](https://doctrine-daily.vercel.app) — learn Symfony with lessons, code exercises and a daily quiz (German)
 - 🌍 [**HolyPole**](https://holypole.vercel.app) — GeoGuessr country guides, visual clues and interactive practice
 - 🗣️ [**dalengua**](https://dalengua.com) — website for a sworn Spanish–German translator
+- 🛡️ [**BitSurance**](https://demo-bitsurance.vercel.app) — demo: website concept for a Bitcoin hardware wallet insurance
 
 ## Minecraft Plugins
 
