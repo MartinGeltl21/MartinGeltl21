@@ -23,20 +23,15 @@ I build websites, small macOS/desktop tools and agent skills — mostly with Typ
 
 ## Current Projects
 
-### ₿ Bitcoin
+- 🗄️ [**FUD Archive**](https://fud-archive.com) — a public archive of bad Bitcoin takes, with original screenshots and dates
+- 🐦 [**Doctrine Daily**](https://doctrine-daily.vercel.app) — learn Symfony with lessons, code exercises and a daily quiz (German)
+- 🌍 [**HolyPole**](https://holypole.vercel.app) — GeoGuessr country guides, visual clues and interactive practice
+- 🗣️ [**dalengua**](https://dalengua.com) — website for a sworn Spanish–German translator
 
-- 🎁 [**sats4you**](https://github.com/MartinGeltl21/sats4you) — Bitcoin gifts from Germany · [live](https://sats4you.vercel.app)
-- 📄 [**Whitepaper**](https://github.com/MartinGeltl21/Whitepaper) — the Bitcoin whitepaper, beautifully typeset with Pretext
-- 💰 [**BitcoinPrice**](https://github.com/MartinGeltl21/BitcoinPrice) — Spigot plugin that shows the Bitcoin price in Minecraft
-
-### 🎮 Games & Fun
+## Minecraft Plugins
 
 - ♟️ [**LichessCraft**](https://github.com/MartinGeltl21/LichessCraft) — play chess in Minecraft with your Lichess account
-- 🚩 [**GenFlag**](https://github.com/MartinGeltl21/outdated-GenFlag) — a flag quiz web app
-
-### 🥗 Web Apps
-
-- 🥦 [**Nutra**](https://github.com/MartinGeltl21/Nutra) — [live](https://nutra-ashy.vercel.app)
+- 💰 [**BitcoinPrice**](https://github.com/MartinGeltl21/BitcoinPrice) — Spigot plugin that shows the Bitcoin price in Minecraft
 
 ## Elsewhere
 
